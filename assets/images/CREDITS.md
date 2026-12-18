@@ -1,6 +1,13 @@
 # Image credits
 
-All photos are from Pexels (free to use under the Pexels License; attribution not required, given here as a courtesy). They are cropped and resized from the originals. They are stand-in photography for this website preview and will be replaced with the breeder's own dogs and puppies.
+The photos listed under English Bulldogs and Shih Tzu below are from Pexels (free to use under the Pexels License; attribution not required, given here as a courtesy). They are cropped and resized from the originals. They are stand-in photography for this website preview and will be replaced with the breeder's own dogs and puppies. The breeder's own photos are listed separately below and are not Pexels images.
+
+Breeder's own photos
+- rica-litter.jpg — Rica, a black and white English Bulldog, with her newborn puppies
+- puppy-chocolate-tan.jpg — chocolate and tan English Bulldog puppy
+- puppy-lilac-tan.jpg — lilac and tan English Bulldog puppy
+- puppy-white-brown.jpg — white and brown English Bulldog puppy
+- puppy-brown-white-profile.jpg — brown and white English Bulldog puppy in profile
 
 English Bulldogs
 - hero-bulldog-puppy.jpg — Sarah Blocksidge, https://www.pexels.com/photo/close-up-photo-of-a-cute-puppy-8358168/
